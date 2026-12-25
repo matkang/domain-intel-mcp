@@ -1,0 +1,20 @@
+name = "domain-intel-mcp"
+main = "src/worker.js"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+[[services]]
+binding = "TECH_API"
+service = "tech-stack-detector-api"
+
+[[services]]
+binding = "SEC_AUDIT_API"
+service = "web-security-audit-api"
+
+[[services]]
+binding = "WHOIS_API"
+service = "domain-rdap-whois-api"
+
+[[services]]
+binding = "BRAND_API"
+service = "brand-intel-api"

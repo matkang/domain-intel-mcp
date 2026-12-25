@@ -1,0 +1,10 @@
+{
+  "name": "domain-intel-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Remote MCP server for domain intelligence: tech stack detection, web security posture, WHOIS/RDAP, brand kits, and a unified full domain dossier.",
+  "scripts": {
+    "test": "node --test tests/mcp.test.mjs"
+  }
+}

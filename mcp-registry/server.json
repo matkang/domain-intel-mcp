@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.workers.minjae-nova.domain-intel-mcp/domain-intel",
+  "title": "Domain Intel",
+  "description": "Domain intelligence: tech stack, security grade, RDAP WHOIS, brand kit, and full domain dossier.",
+  "repository": {
+    "url": "https://github.com/matkang/domain-intel-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://rapidapi.com/user/minjaenova",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://domain-intel-mcp.minjae-nova.workers.dev/mcp"
+    }
+  ]
+}
